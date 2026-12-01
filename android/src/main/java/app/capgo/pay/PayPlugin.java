@@ -33,7 +33,7 @@ import org.json.JSONObject;
 @CapacitorPlugin(name = "Pay")
 public class PayPlugin extends Plugin {
 
-    private final String pluginVersion = "8.2.7";
+    private final String pluginVersion = "9.0.0";
 
     private boolean paymentInProgress = false;
     private boolean resolutionInProgress = false;
