@@ -329,8 +329,6 @@ const result = await Pay.requestPayment({
 // `result.apple.shippingMethod` is the method the user selected
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -345,6 +343,8 @@ This plugin is a focused, lightweight package. If you need a broader native feat
 - [`@capgo/native-purchases`](https://github.com/Cap-go/capacitor-native-purchases) ([docs](https://capgo.app/docs/plugins/native-purchases/)) — Use `capacitor-pay` (Apple Pay / Google Pay) for physical goods & external services, and `capacitor-native-purchases` (StoreKit / Play Billing) for in-app digital goods & subscriptions.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
