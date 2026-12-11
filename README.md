@@ -331,6 +331,21 @@ const result = await Pay.requestPayment({
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Need more features? Full-suite Capgo plugins
+
+This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
+
+- [`@capgo/capacitor-stripe-pay`](https://github.com/Cap-go/capacitor-stripe-pay) ([docs](https://capgo.app/docs/plugins/stripe-pay/)) — Need more than Triggering native Apple Pay (iOS) and Google Pay (Android) payment sheets? `@capgo/capacitor-stripe-pay` includes this plus Stripe Payment Sheet, Stripe Payment Flow, card input UI, and native Stripe SDK confirmation.
+
+### Complementary Capgo plugins
+
+- [`@capgo/native-purchases`](https://github.com/Cap-go/capacitor-native-purchases) ([docs](https://capgo.app/docs/plugins/native-purchases/)) — Use `capacitor-pay` (Apple Pay / Google Pay) for physical goods & external services, and `capacitor-native-purchases` (StoreKit / Play Billing) for in-app digital goods & subscriptions.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`isPayAvailable(...)`](#ispayavailable)
