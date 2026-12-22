@@ -52,7 +52,7 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 | v6.\*.\*       | v6.\*.\*                | ❌         |
 | v5.\*.\*       | v5.\*.\*                | ❌         |
 
-> **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
+> **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained. On Capacitor 8, read [Migrating from v8 to v9](#migrating-from-v8-to-v9) before installing v9 of this plugin.
 
 ## Install
 
