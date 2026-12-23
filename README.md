@@ -1,6 +1,8 @@
-# @capgo/capacitor-pay
+# Capacitor Pay Plugin: Native Apple Pay and Google Pay
 
-Accept Apple Pay and Google Pay in your Capacitor app with one JavaScript API, using the native payment sheets.
+<a id="capgocapacitor-pay"></a>
+
+Accept Apple Pay and Google Pay in your Capacitor app with one JavaScript API, using the native payment sheets. Install `@capgo/capacitor-pay` for native payments on iOS (PassKit) and Android (Google Pay via Google Play services). Works in Ionic apps and plain Capacitor projects. Web is not supported: `isPayAvailable()` returns `available: false` on web, and `requestPayment()` throws unimplemented.
 
 <a href="https://capgo.app/?ref=plugin_pay"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-pay" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
@@ -13,7 +15,7 @@ Accept Apple Pay and Google Pay in your Capacitor app with one JavaScript API, u
 > 🤖 **Building with an AI coding agent?** Install [Capgo skills](https://capgo.app/skills/?ref=plugin_pay) so Claude Code, Codex, Cursor, Copilot, or Gemini CLI know how to install and use `@capgo/capacitor-pay` in your Capacitor app: `npx skills add Cap-go/capgo-skills`. Then ask your agent: *"Add @capgo/capacitor-pay to my Capacitor app and wire it up."* [Agent setup guides](https://capgo.app/agents/?ref=plugin_pay) · [Hosted MCP](https://capgo.app/docs/ai/mcp/?ref=plugin_pay)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Cap-go/capacitor-pay/main/assets/github-social-preview.png" alt="@capgo/capacitor-pay for Capacitor apps" width="300" />
+  <img src="https://raw.githubusercontent.com/Cap-go/capacitor-pay/main/assets/github-social-preview.png" alt="Capacitor Pay plugin: Apple Pay and Google Pay payment sheets in a mobile app" width="300" />
 </p>
 
 ## Built and maintained with AI
@@ -38,7 +40,7 @@ We build, improve and fix our plugins with heavy use of AI, so issues usually ge
 
 ## Documentation
 
-The most complete doc is available here: https://capgo.app/docs/plugins/pay/
+[Read the full Capacitor Pay plugin documentation on Capgo](https://capgo.app/docs/plugins/pay/).
 
 ## Compatibility
 
@@ -53,6 +55,8 @@ The most complete doc is available here: https://capgo.app/docs/plugins/pay/
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
 ## Migrating from v8 to v9
+
+<a id="migrating-from-v8-to-v9"></a>
 
 v9 of `@capgo/capacitor-pay` targets Capacitor 9. Update Capacitor and this plugin together, then sync the native projects:
 
@@ -80,6 +84,8 @@ Use the `capacitor-plugins` skill from `cap-go/capacitor-skills` to install the 
 ```
 
 If you prefer Manual Setup, install the plugin by running the following commands and follow the platform-specific instructions below:
+
+On Capacitor 8? See [Migrating from v8 to v9](#migrating-from-v8-to-v9) before installing.
 
 ```bash
 # Install (choose one)
@@ -336,11 +342,11 @@ const result = await Pay.requestPayment({
 
 This plugin is a focused, lightweight package. If you need a broader native feature set in one plugin:
 
-- [`@capgo/capacitor-stripe-pay`](https://github.com/Cap-go/capacitor-stripe-pay) ([docs](https://capgo.app/docs/plugins/stripe-pay/)) — Need more than Triggering native Apple Pay (iOS) and Google Pay (Android) payment sheets? `@capgo/capacitor-stripe-pay` includes this plus Stripe Payment Sheet, Stripe Payment Flow, card input UI, and native Stripe SDK confirmation.
+- [`@capgo/capacitor-stripe-pay`](https://github.com/Cap-go/capacitor-stripe-pay) ([docs](https://capgo.app/docs/plugins/stripe-pay/)): Need more than Triggering native Apple Pay (iOS) and Google Pay (Android) payment sheets? `@capgo/capacitor-stripe-pay` includes this plus Stripe Payment Sheet, Stripe Payment Flow, card input UI, and native Stripe SDK confirmation.
 
 ### Complementary Capgo plugins
 
-- [`@capgo/native-purchases`](https://github.com/Cap-go/capacitor-native-purchases) ([docs](https://capgo.app/docs/plugins/native-purchases/)) — Use `capacitor-pay` (Apple Pay / Google Pay) for physical goods & external services, and `capacitor-native-purchases` (StoreKit / Play Billing) for in-app digital goods & subscriptions.
+- [`@capgo/native-purchases`](https://github.com/Cap-go/capacitor-native-purchases) ([docs](https://capgo.app/docs/plugins/native-purchases/)): Use `capacitor-pay` (Apple Pay / Google Pay) for physical goods and external services, and `capacitor-native-purchases` (StoreKit / Play Billing) for in-app digital goods and subscriptions.
 
 <!-- capgo-related-plugins:end -->
 
